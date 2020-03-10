@@ -5,7 +5,7 @@ Everlearn will provide for each client the following credentials information
 - `client_secret`: **ABCDEFGHIJKLMNOP123456**
 
 
-## 1. To retrieve access_token
+## 1. To retrieve `access_token`
 For Tenant to retrieve `access_token` from Everlearn
 
 **Request**
@@ -30,7 +30,10 @@ Everlearn will validate this `client_id` and `client_secrect` and return result 
 }
 ```
 
-##2. Using `access_token` to query Everlearn API
+
+
+## 2. Using `access_token` to query Everlearn API
+
 When trying to access Everlearn API, tenant will need to include the retrieved `access_token` in step 1 in ther Authentication header. Thei API request to Everlearn will look like this:
 
 ```http
