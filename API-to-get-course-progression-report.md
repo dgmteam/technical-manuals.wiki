@@ -17,7 +17,6 @@ Response from Everlearn will including the following fields:
    items: --- List of learners' progress information for each course
    {
       courseId: string
-      courseReferenceId: string
       learnerId: string
       learningState: enumeration --- ('NotStarted' | 'InProgress' | 'Completed')
       progression: number --- Completion percentage of learner for each course
@@ -39,7 +38,7 @@ Content-Type: application/json
 Accept: application/json
 Authorization: Bearer <access_token>
 Body: {
-    ids: ["0e80356b-a017-41db-a9b5-9ceb27523684", "d31beba5-7c68-4ea9-9115-2582b9cfc521"]
+    ids: ["10001", "10002"]
     take: 20
     skip: 0
 }
@@ -51,8 +50,7 @@ Response:
     "count": 27,
     "items": [
         {
-            "courseId": "0e80356b-a017-41db-a9b5-9ceb27523684",
-            "courseReferenceId": "10001",
+            "courseId": "10001",
             "learnerId": "64e46663-c4c0-4f86-9405-02e145008d1b",
             "progression": "50",
             "learningState": "InProgress",
@@ -63,8 +61,7 @@ Response:
             "lastAccessDate": "2020-02-27T10:57:49.151744Z"
         },
         {
-            "courseId": "0e80356b-a017-41db-a9b5-9ceb47523684",
-            "courseReferenceId": "10002",
+            "courseId": "10002",
             "learnerId": "64e46663-c4c0-4f86-9405-07e145008d1b",
             "progression": "30",
             "learningState": "Completed",
