@@ -107,7 +107,7 @@ Everlearn will use this endpoint to retrieve user information
 **Request**
 - Method: `GET`
 - Content-type: `application/json`
-- Headers: `Authentication: {token_type} {access_token}
+- Headers: `Authentication: {token_type} {access_token}`
 
 Example:
 ```http
