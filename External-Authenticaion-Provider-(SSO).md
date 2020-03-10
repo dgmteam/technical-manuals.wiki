@@ -126,3 +126,7 @@ Provider will validate the access_token and return requested user's information 
   email: string, optional
 }
 ```
+
+# 4. Others
+## 4.1. Integrate button in Tenant website
+To have a button in Tenant's website to link to Everlearn (without needs of re-log in), Tenant will only need to create a button that link to Everlearn sign-in website. In this example, it will be `https://id.everlearn.vn/signin-taekwang`
