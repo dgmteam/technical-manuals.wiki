@@ -4,6 +4,10 @@ Everlearn will provide for each client the following credentials information
 - `client_id`: **tenant-a**
 - `client_secret`: **ABCDEFGHIJKLMNOP123456**
 
+_The value given here is just for demonstration purpose_
+
+
+
 
 ## 1. To retrieve `access_token`
 For Tenant to retrieve `access_token` from Everlearn
