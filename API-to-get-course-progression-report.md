@@ -71,8 +71,7 @@ Response:
             "timeSpentOnline": 380,
             "timeSpentOffline": 0,
             "lastAccessDate": "2020-02-27T10:57:49.151744Z"
-        },
-        
+        }
     ]
 }
 ```
