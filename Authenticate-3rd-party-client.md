@@ -24,6 +24,7 @@ grant_type=client_credentials
 ```
 
 **Response**
+
 Everlearn will validate this `client_id` and `client_secrect` and return result in the below format:
 
 ```js
