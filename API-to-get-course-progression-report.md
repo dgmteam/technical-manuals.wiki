@@ -10,6 +10,7 @@ _* In order to call these APIs, tenants need to has `access_token` provided by E
   * take: Maximum number of records to take
 
 **Response**
+
 Response from Everlearn will including the following fields:
 ```
 {
