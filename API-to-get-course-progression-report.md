@@ -40,7 +40,7 @@ Accept: application/json
 Authorization: Bearer <access_token>
 Body: {
     ids: ["10001", "10002"]
-    take: 20
+    take: 2
     skip: 0
 }
 ```
