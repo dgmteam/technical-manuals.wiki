@@ -16,7 +16,8 @@ Response from Everlearn will including the following fields:
 {
    count: number --- Total number of records
    items: --- List of learners' progress information for each course
-   [{
+   [
+   {
       courseId: string
       learnerId: string
       learningState: enumeration --- ('NotStarted' | 'InProgress' | 'Completed')
@@ -26,7 +27,8 @@ Response from Everlearn will including the following fields:
       timespentOnline: number --- in seconds. Total time spent of learner in this course for Online training
       timespentOffline: number --- in seconds. Total time spent of learner in this course for Offline / Classroom training
       lastAccessDate: DateTime --- Time when learn has their last activitity in this course
-   }]
+   }
+   ]
 }
 ```
 
