@@ -55,6 +55,7 @@ Response:
     "items": [
         {
             "courseId": "10001",
+            "sessionId: "101",
             "learnerId": "64e46663-c4c0-4f86-9405-02e145008d1b",
             "progression": "50",
             "learningState": "InProgress",
@@ -66,6 +67,7 @@ Response:
         },
         {
             "courseId": "10002",
+            "sessionId: "102",
             "learnerId": "64e46663-c4c0-4f86-9405-07e145008d1b",
             "progression": "30",
             "learningState": "Completed",
