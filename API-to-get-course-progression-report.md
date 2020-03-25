@@ -19,6 +19,7 @@ Response from Everlearn will including the following fields:
    [
    {
       courseId: string
+      sessionId: string
       learnerId: string
       learningState: enumeration --- ('NotStarted' | 'InProgress' | 'Completed')
       progression: number --- Completion percentage of learner for each course
