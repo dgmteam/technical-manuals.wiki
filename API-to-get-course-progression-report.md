@@ -87,6 +87,9 @@ Response:
 **Request**
 - Method: `POST`
 - URL: `https://api.everlearn.vn/api/v1/everlearn/external/reports/courses/learners/all`
+Parameters:
+skip: Number of records to skip
+take: Maximum number of records to take
 
 **Response**
 Response from Everlearn will be the same as response from part 1
