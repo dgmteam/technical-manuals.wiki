@@ -37,7 +37,7 @@ Example:
 
 Request:
 ```http
-POST https://api.everlearn.vn/api/v1/everlearn/reports/courses/learners
+POST https://api.everlearn.vn/api/v1/everlearn/external/reports/courses/learners
 Content-Type: application/json
 Accept: application/json
 Authorization: Bearer <access_token>
