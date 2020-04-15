@@ -206,72 +206,6 @@ Response:
                 ]
             },
             {
-                "categoryTitle": "Satisfaction",
-                "content": "Rating",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "9f754308-b730-4a2c-9b8a-ba9a48c236ac",
-                        "content": "1",
-                        "points": 1
-                    },
-                    {
-                        "id": "c1feea7a-21e7-4808-bbd5-f8b5be2c4563",
-                        "content": "2",
-                        "points": 2
-                    },
-                    {
-                        "id": "893198aa-e834-40da-8e38-92120b3926c0",
-                        "content": "3",
-                        "points": 3
-                    }
-                ]
-            },
-            {
-                "categoryTitle": "Satisfaction",
-                "content": "Score",
-                "questionType": 2,
-                "answers": [
-                    {
-                        "id": "172ba969-df1e-4025-897c-2ef9b24826db",
-                        "content": "1",
-                        "points": 1
-                    },
-                    {
-                        "id": "51d964d1-37ec-4b6d-b24d-ffda2a2deb77",
-                        "content": "2",
-                        "points": 2
-                    },
-                    {
-                        "id": "2f5c4e29-e8a7-4a27-ad21-ecfbc3fd7318",
-                        "content": "3",
-                        "points": 3
-                    }
-                ]
-            },
-            {
-                "categoryTitle": "Satisfaction",
-                "content": "Multiple choice",
-                "questionType": 3,
-                "answers": [
-                    {
-                        "id": "3b7bf062-7906-48d2-be42-605df1eb0369",
-                        "content": "1",
-                        "points": 1
-                    },
-                    {
-                        "id": "b83ebb9a-aa1d-466f-9c0b-1797c31cf9d9",
-                        "content": "2",
-                        "points": 2
-                    },
-                    {
-                        "id": "d718e7be-f63c-48ec-a7fb-500875146595",
-                        "content": "3",
-                        "points": 3
-                    }
-                ]
-            },
-            {
                 "categoryTitle": "Engagement",
                 "content": "Before taking this course, how much were you interested in its general topic?",
                 "questionType": 1,
@@ -304,38 +238,6 @@ Response:
                 ]
             },
             {
-                "categoryTitle": "Engagement",
-                "content": "After this course, did your interest in this topic increase?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "a7dd4dfb-f47d-4fce-b860-4f874df751a5",
-                        "content": "Not at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "526b0c5a-9c9d-4145-acf5-b55f886b17dd",
-                        "content": "Not so much",
-                        "points": 2
-                    },
-                    {
-                        "id": "2380f7d0-7ad6-4e2b-9513-0f6f7dfe7336",
-                        "content": "Neutral",
-                        "points": 3
-                    },
-                    {
-                        "id": "3311ef0d-3af2-42dc-9ff6-0ce857999764",
-                        "content": "It did increase",
-                        "points": 4
-                    },
-                    {
-                        "id": "35148b93-acfe-4118-a636-cfe48cc9ce9e",
-                        "content": "It did increase a lot",
-                        "points": 5
-                    }
-                ]
-            },
-            {
                 "categoryTitle": "Impact",
                 "content": "How likely are you to apply what you have learned to your job?",
                 "questionType": 1,
@@ -363,38 +265,6 @@ Response:
                     {
                         "id": "2e758eaa-7da3-435d-b5c2-edc1e324b584",
                         "content": "Definitely",
-                        "points": 5
-                    }
-                ]
-            },
-            {
-                "categoryTitle": "Impact",
-                "content": "What impact will this course have on your daily work?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "d33c0e60-2b4e-481c-97df-95a2e898b1cb",
-                        "content": "No impact at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "c8474267-3639-4db1-9242-af7c8de592b0",
-                        "content": "No real impact",
-                        "points": 2
-                    },
-                    {
-                        "id": "106344ac-5f0d-4971-bd91-434e3e374367",
-                        "content": "Not sure at this stage",
-                        "points": 3
-                    },
-                    {
-                        "id": "4d667822-e709-4ee1-a187-107e136c908c",
-                        "content": "A certain impact",
-                        "points": 4
-                    },
-                    {
-                        "id": "189b1ee2-9fce-4664-bc79-e980cc2f50da",
-                        "content": "A big impact",
                         "points": 5
                     }
                 ]
@@ -459,38 +329,6 @@ Response:
                 ]
             },
             {
-                "categoryTitle": "Use of the platform",
-                "content": "How user-friendly was the interface?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "cb53cdb4-ff6a-4a24-977b-ceef329edde6",
-                        "content": "Not user-friendly at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "d7728131-95d3-49b7-bc8b-434b67b0045b",
-                        "content": "Not really user-friendly",
-                        "points": 2
-                    },
-                    {
-                        "id": "9321e6b9-28e2-4a7c-9e5d-36b76d31f12e",
-                        "content": "OK",
-                        "points": 3
-                    },
-                    {
-                        "id": "4d579094-99a4-441a-832d-7d8c8ac5b4f3",
-                        "content": "Quite user-friendly",
-                        "points": 4
-                    },
-                    {
-                        "id": "b7699202-944a-40ec-ab38-0f8ba84020e4",
-                        "content": "Very user-friendly",
-                        "points": 5
-                    }
-                ]
-            },
-            {
                 "categoryTitle": "Course content",
                 "content": "How would you rate the pace of this course?",
                 "questionType": 1,
@@ -523,174 +361,8 @@ Response:
                 ]
             },
             {
-                "categoryTitle": "Course content",
-                "content": "10. How would you rate the difficulty of this course?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "69305774-64e6-413f-8241-5e73366ec0fd",
-                        "content": "Not appropriate at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "e20d2171-d6a0-4378-973f-c77a38e5b0c3",
-                        "content": "Not really appropriate",
-                        "points": 2
-                    },
-                    {
-                        "id": "505a4802-5022-439f-aade-b71dc926f5a1",
-                        "content": "OK",
-                        "points": 3
-                    },
-                    {
-                        "id": "138abab9-6397-4392-bc7d-2c68982126b7",
-                        "content": "Appropriate",
-                        "points": 4
-                    },
-                    {
-                        "id": "25459c00-3787-4742-a68e-d1458d4d528f",
-                        "content": "Very appropriate",
-                        "points": 5
-                    }
-                ]
-            },
-            {
-                "categoryTitle": "Course content",
-                "content": "How would you rate the amount of activities in this course?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "5c98cf86-0608-466f-bdd3-a0e9c483edd6",
-                        "content": "Not appropriate at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "f2062349-f5bf-4f12-9909-45d12b60b1ef",
-                        "content": "Not really appropriate",
-                        "points": 2
-                    },
-                    {
-                        "id": "6cae4e88-32be-4a48-a82f-3231cd5acd52",
-                        "content": "OK",
-                        "points": 3
-                    },
-                    {
-                        "id": "d822c1f9-0c85-48a0-bbb0-19924c14510e",
-                        "content": "Appropriate",
-                        "points": 4
-                    },
-                    {
-                        "id": "4df4425f-f3ad-4f0f-b16b-66b94f4df230",
-                        "content": "Very appropriate",
-                        "points": 5
-                    }
-                ]
-            },
-            {
-                "categoryTitle": "Course content",
-                "content": "How would you rate the structure of this course?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "80b1e429-d0ba-477f-abec-1d4e926225f2",
-                        "content": "Not appropriate at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "29e3aaaa-f48a-49e1-9a54-56f04ca387c5",
-                        "content": "Not really appropriate",
-                        "points": 2
-                    },
-                    {
-                        "id": "a61650a9-98c4-464c-b6e6-c26e11ca9aa4",
-                        "content": "OK",
-                        "points": 3
-                    },
-                    {
-                        "id": "9e109b4d-6c83-4f82-bd26-eada89c9abff",
-                        "content": "Appropriate",
-                        "points": 4
-                    },
-                    {
-                        "id": "c407adb4-cc70-46de-95c3-7dfd2e03ea1f",
-                        "content": "Very appropriate",
-                        "points": 5
-                    }
-                ]
-            },
-            {
-                "categoryTitle": "Course content",
-                "content": "How would you rate the content relevance?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "f7a8566b-d4d6-4d38-99cf-5382db52b254",
-                        "content": "Not appropriate at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "8168aca5-b7f5-4a83-9c76-4a2c60ef8a91",
-                        "content": "Not really appropriate",
-                        "points": 2
-                    },
-                    {
-                        "id": "90b8d0cb-b2c8-4bd9-af38-8c0415a3dd3c",
-                        "content": "OK",
-                        "points": 3
-                    },
-                    {
-                        "id": "63007893-3946-46b8-af67-7ac13383076b",
-                        "content": "Appropriate",
-                        "points": 4
-                    },
-                    {
-                        "id": "de6f3cbc-3748-435d-baf5-41d6c19bcd84",
-                        "content": "Very appropriate",
-                        "points": 5
-                    }
-                ]
-            },
-            {
-                "categoryTitle": "Course content",
-                "content": "How would you rate the look and feel of the course content?",
-                "questionType": 1,
-                "answers": [
-                    {
-                        "id": "167f8d40-c6e2-4776-95bb-fdd8940c884e",
-                        "content": "Not appropriate at all",
-                        "points": 1
-                    },
-                    {
-                        "id": "71f13427-51b7-46ae-84ab-60a85c50530c",
-                        "content": "Not really appropriate",
-                        "points": 2
-                    },
-                    {
-                        "id": "6fe90163-9b2c-450d-bec6-abdda5fa9db7",
-                        "content": "OK",
-                        "points": 3
-                    },
-                    {
-                        "id": "cb2e5f01-2232-485d-96ee-89179eed5354",
-                        "content": "Appropriate",
-                        "points": 4
-                    },
-                    {
-                        "id": "d2a40e0d-4b88-4d87-8786-3c18cf3a7eef",
-                        "content": "Very appropriate",
-                        "points": 5
-                    }
-                ]
-            },
-            {
                 "categoryTitle": "Improvements",
                 "content": "What did you like in the course?",
-                "questionType": 4,
-                "answers": []
-            },
-            {
-                "categoryTitle": "Improvements",
-                "content": "Do you have any suggestion to help us improve the course?",
                 "questionType": 4,
                 "answers": []
             },
