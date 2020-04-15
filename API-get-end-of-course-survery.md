@@ -127,11 +127,16 @@ Response from Everlearn will including the following fields:
            categoryTitle: string
            content: string --- Question content
            questionType: number --- 1 = Rating, 2 = Score, 3 = MultipleChoice, 4 = Text, 5 = NPS
+           npsAnswers: [ ---- List of answers for NPS question
+             points: number
+             numberOfLearnersSelected: number
+           ]
            answers: [ ---- List of answers for question
              {
                id: string
                content: string
                points: number
+               numberOfLearnersSelected: number ----- Number of learners selected this answer
              }
           ]
        }]
