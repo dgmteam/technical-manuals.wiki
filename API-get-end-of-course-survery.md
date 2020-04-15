@@ -88,6 +88,7 @@ Parameters:
   * take: Maximum number of records to take
 
 **Response**
+
 Response from Everlearn will be the same as response from part 1
 
 
@@ -96,8 +97,8 @@ Response from Everlearn will be the same as response from part 1
 - Method: `POST`
 - URL: `https://api.everlearn.vn/api/v1/everlearn/external/reports/end-of-course-survey/course`
 - Parameters:
-  * courseId (or courseReferenceId): Course Id 
-  * sessionId (or sessionReferenceId): Allow nulable
+  * courseId or courseReferenceId
+  * sessionId or sessionReferenceId: Allow nulable
 **Response**
 
 Response from Everlearn will including the following fields:
@@ -387,6 +388,7 @@ Response:
   * sessionId or sessionReferenceId: Allow nulable
   * skip: Number of records to skip
   * take: Maximum number of records to take
+
 **Response**
 
 Response from Everlearn will including the following fields:
