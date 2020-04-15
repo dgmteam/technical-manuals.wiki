@@ -99,6 +99,7 @@ Response from Everlearn will be the same as response from part 1
 - Parameters:
   * courseId or courseReferenceId
   * sessionId or sessionReferenceId: Allow nulable
+
 **Response**
 
 Response from Everlearn will including the following fields:
