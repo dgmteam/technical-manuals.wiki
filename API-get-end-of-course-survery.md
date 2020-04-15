@@ -148,8 +148,8 @@ Content-Type: application/json
 Accept: application/json
 Authorization: Bearer <access_token>
 Body: {
-   "courseReferenceId": "ffe061eb-e4ab-49ee-81f2-e3784c613d16",
-   "sessionReferenceId": "1acc8ff8-771c-4c8e-8681-16f339663153",
+   "courseReferenceId": "ffe061eb-e4ab-49ee-81f2-e3784c613d16"
+   "sessionReferenceId": "1acc8ff8-771c-4c8e-8681-16f339663153"
 }
 ```
 
