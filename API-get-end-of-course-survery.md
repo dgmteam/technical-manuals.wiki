@@ -121,18 +121,18 @@ Response from Everlearn will including the following fields:
       numberOfPassives: number --- Number of passives
       numberOfPromoters: number --- Number of promoters
       lastCompletedDate: datetime --- Time when learner completed survey,
-      questions: {
+      questions: [{ --- List of questions end of course survey
            categoryTitle: string
-           content: string
-           questionType: enum
-           answers: [
+           content: string --- Question content
+           questionType: number --- 1 = Rating, 2 = Score, 3 = MultipleChoice, 4 = Text, 5 = NPS
+           answers: [ ---- List of answers for question
              {
                id: string
                content: string
                points: number
              }
           ]
-       }
+       }]
    }
 ]
 ```
@@ -383,15 +383,14 @@ Response:
 - Method: `POST`
 - URL: `https://api.everlearn.vn/api/v1/everlearn/external/reports/end-of-course-survey/course/answers/details`
 - Parameters:
-  * courseId (or courseReferenceId): Course Id 
-  * sessionId (or sessionReferenceId): Allow nulable
+  * courseId or courseReferenceId
+  * sessionId or sessionReferenceId: Allow nulable
   * skip: Number of records to skip
   * take: Maximum number of records to take
 **Response**
 
 Response from Everlearn will including the following fields:
 ```
-
 {
   count: number
   items: [
@@ -406,14 +405,14 @@ Response from Everlearn will including the following fields:
          learnerId: string
          learnerReferenceId: string
          learnerFullName: string
-         answers: [
+         answers: [ --- List of learner's answers 
              {
                 questionId: string,
                 questionCategoryName: string
-                questionType: number
+                questionType: number --- 1 = Rating, 2 = Score, 3 = MultipleChoice, 4 = Text, 5 = NPS
                 answerDate: DateTime
-                answer: dynamic
-                answerDetails: string
+                answer: dynamic --- [MultipleChoice]: List answer ids, [Rating, Score, NPS]: number
+                answerDetails: string --- [Text]: Content of learner's answer, [Rating, Score]: Content of selected answer
              }
          ]
     }
@@ -431,8 +430,8 @@ Content-Type: application/json
 Accept: application/json
 Authorization: Bearer <access_token>
 Body: {
-   "courseReferenceId": "ffe061eb-e4ab-49ee-81f2-e3784c613d16",
-   "sessionReferenceId": "1acc8ff8-771c-4c8e-8681-16f339663153",
+   "courseReferenceId": "ffe061eb-e4ab-49ee-81f2-e3784c613d16"
+   "sessionReferenceId": "1acc8ff8-771c-4c8e-8681-16f339663153"
 }
 ```
 
