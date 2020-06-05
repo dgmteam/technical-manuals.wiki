@@ -419,6 +419,9 @@ Response from Everlearn will including the following fields:
                 questionCategoryName: string
                 questionType: number --- 1 = Rating, 2 = Score, 3 = MultipleChoice, 4 = Text, 5 = NPS
                 answerDate: DateTime
+                totalPoints: number --- Sum points of all learners
+                numberOfLearnersAnswer: number --- Number of learners answer
+                aggregatePoint: number --- Aggregate Point (totalPoints/numberOfLearnersAnswer)
                 answer: dynamic --- [MultipleChoice]: List answer ids, [Rating, Score, NPS]: number
                 answerDetails: string --- [Text]: Content of learner's answer, [Rating, Score]: Content of selected answer
              }
@@ -462,6 +465,9 @@ Response:
                     "questionCategoryName": "Satisfaction",
                     "answerDate": "2020-04-02T05:47:52.2240294Z",
                     "questionType": 1,
+                    "totalPoints": 514,
+                    "numberOfLearnersAnswer": 129,
+                    "aggregatePoint": 3.0,
                     "answer": "2",
                     "answerDetails": "Dissatisfied"
                 }
