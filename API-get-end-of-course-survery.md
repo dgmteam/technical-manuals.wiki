@@ -139,7 +139,16 @@ Response from Everlearn will including the following fields:
                numberOfLearnersSelected: number ----- Number of learners selected this answer
              }
           ]
-       }]
+       }],
+     "categories": [
+            {
+                "categoryId": string,
+                "totalPoints": number,
+                "numberOfLearnersAnswer": number,
+                "aggregatePoint": number
+            },
+        ]
+    },
    }
 ]
 ```
@@ -379,7 +388,50 @@ Response:
                 "questionType": 5,
                 "answers": []
             }
+        ],
+        "categories": [
+            {
+                "courseReferenceId": "0b42fed0-74a4-4423-9d9d-684c22cc3a4c",
+                "sessionReferenceId": "8560709c-2f4e-4409-a6e6-30f3accb09a9",
+                "categoryId": "04c2b603-342a-4095-8a71-95d755674e77",
+                "totalPoints": 3,
+                "numberOfLearnersAnswer": 1,
+                "aggregatePoint": 3.0
+            },
+            {
+                "courseReferenceId": "0b42fed0-74a4-4423-9d9d-684c22cc3a4c",
+                "sessionReferenceId": "8560709c-2f4e-4409-a6e6-30f3accb09a9",
+                "categoryId": "f684502a-2e56-496c-b641-877f4b2d6e72",
+                "totalPoints": 3,
+                "numberOfLearnersAnswer": 1,
+                "aggregatePoint": 3.0
+            },
+            {
+                "courseReferenceId": "0b42fed0-74a4-4423-9d9d-684c22cc3a4c",
+                "sessionReferenceId": "8560709c-2f4e-4409-a6e6-30f3accb09a9",
+                "categoryId": "84c2b140-f3dc-4c41-8844-f3ab94696143",
+                "totalPoints": 3,
+                "numberOfLearnersAnswer": 1,
+                "aggregatePoint": 3.0
+            },
+            {
+                "courseReferenceId": "0b42fed0-74a4-4423-9d9d-684c22cc3a4c",
+                "sessionReferenceId": "8560709c-2f4e-4409-a6e6-30f3accb09a9",
+                "categoryId": "1e859ee1-6d73-4262-a7c8-eb812018bd9f",
+                "totalPoints": 2,
+                "numberOfLearnersAnswer": 1,
+                "aggregatePoint": 2.0
+            },
+            {
+                "courseReferenceId": "0b42fed0-74a4-4423-9d9d-684c22cc3a4c",
+                "sessionReferenceId": "8560709c-2f4e-4409-a6e6-30f3accb09a9",
+                "categoryId": "d0b76ee5-227f-4433-b996-f5d45653bf23",
+                "totalPoints": 3,
+                "numberOfLearnersAnswer": 1,
+                "aggregatePoint": 3.0
+            }
         ]
+    },
     }
 ]
 ```
