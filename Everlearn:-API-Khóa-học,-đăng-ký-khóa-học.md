@@ -122,8 +122,8 @@ Kết quả trả về là Id của bản đăng ký learner vào khóa học, s
 ```
 
 Để truy cập vào khóa học này thì dùng tạo link như sau:
-[Domain]/learning/course/{registrationId}
+```[Domain]/learning/course/{registrationId}```
 
-**Ví dụ: **
+*Ví dụ: *
 
 https://mbs.everlearn.vn/learning/course/60c81a5f-7430-4729-833c-37a04b00f39c
