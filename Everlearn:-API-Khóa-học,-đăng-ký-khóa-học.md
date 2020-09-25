@@ -40,6 +40,7 @@ Kết quả trả về gồm 2 giá trị:
     createdDate: DateTime - Thời gian course được tạo
     topicName: string - Tên topic
     industryName: string - Tên industry
+    status: int - Trạng thái của course ( 1= Draft, 2 = Published, 3 = Archived)
  }]
 ```
 
