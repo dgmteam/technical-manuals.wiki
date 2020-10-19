@@ -127,4 +127,4 @@ Kết quả trả về là Id của bản đăng ký learner vào khóa học, s
 
 *Ví dụ: *
 
-https://mbs.everlearn.vn/learning/course/60c81a5f-7430-4729-833c-37a04b00f39c
+https://smecare.everlearn.vn/learning/course/60c81a5f-7430-4729-833c-37a04b00f39c
