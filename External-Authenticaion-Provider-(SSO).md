@@ -121,7 +121,7 @@ Provider will validate the access_token and return requested user's information 
 
 ```
 {
-  id: string, required
+  sub: string, required
   name: string, optional
   email: string, optional
 }
