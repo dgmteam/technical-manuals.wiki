@@ -79,6 +79,7 @@ Kết quả trả về gồm 2 giá trị:
   - Items: Danh sách courses trả về, cấu trúc dữ liệu như sau
 ```
  [{
+    id: Guid - Id của registration
     courseId: Guid - Id của course
     courseTitle: string - Tiêu đề course
     thumbnailUrl: string - Ảnh của course
